@@ -49,3 +49,13 @@ Para usar fotos reales: guarda `<id>.jpg` en esa carpeta y cambia la extensión 
 Necesita un hosting con Node (Render, Railway, Fly.io…). Define `JWT_SECRET`
 y `NODE_ENV=production`, y usa un disco persistente para `db/regalandia.db`
 (o migra a PostgreSQL/MySQL; el esquema SQL es casi igual).
+
+## Publicar gratis en Render (con render.yaml)
+1. Sube el contenido de esta carpeta a un repositorio de GitHub.
+2. En render.com: New + → Blueprint → elige el repositorio → Apply.
+3. Cuando diga "Live", tu sitio queda en https://regalandia.onrender.com (o similar).
+Aviso: en el plan gratis los datos (cuentas, mesas, pedidos) se borran al reiniciar el servidor.
+
+## Cambiar logo e imágenes
+- Logo: `public/img/logo.svg`.
+- Fotos de productos: ver `IMAGENES.md` (se nombran `<id>.jpg`).

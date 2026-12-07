@@ -1,3 +1,4 @@
+# Configuración automática para Render (plan gratuito)
 services:
   - type: web
     name: regalandia

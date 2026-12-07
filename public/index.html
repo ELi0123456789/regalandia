@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regalandia | Mesa de Regalos Digital</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+
+  
+
+
+  
+
+  
+
+
+
+  
+
+</head>
+<body>
+  <div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <section class="auth-card">
+      <div class="auth-card-head"><button class="auth-close" id="authClose" type="button" aria-label="Cerrar">×</button><h2 id="authTitle">Bienvenido a Regalandia</h2><p id="authSubtitle">Crea tu cuenta para organizar tu celebración.</p></div>
+      <div class="auth-tabs"><button class="auth-tab active" id="authTabRegister" type="button">Crear cuenta</button><button class="auth-tab" id="authTabLogin" type="button">Iniciar sesión</button></div>
+      <form class="auth-form" id="authForm">
+        <div class="auth-extra-fields" id="authExtraFields">
+          <div class="auth-field" id="authNameWrap"><label for="authName">Nombre completo</label><input id="authName" type="text" autocomplete="name" maxlength="80" placeholder="Tu nombre completo" required></div>
+          <div class="auth-field"><label for="authPhone">Teléfono</label><input id="authPhone" type="tel" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 dígitos" required></div>
+          <div class="auth-section-label">Domicilio</div>
+          <div class="auth-field"><label for="authStreet">Calle y número</label><input id="authStreet" type="text" autocomplete="street-address" maxlength="120" placeholder="Calle, número exterior e interior" required></div>
+          <div class="auth-two-col">
+            <div class="auth-field"><label for="authColonia">Colonia</label><input id="authColonia" type="text" maxlength="80" placeholder="Colonia" required></div>
+            <div class="auth-field"><label for="authCp">Código postal</label><input id="authCp" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code" placeholder="5 dígitos" required></div>
+          </div>
+          <div class="auth-two-col">
+            <div class="auth-field"><label for="authMunicipio">Alcaldía / Municipio</label><input id="authMunicipio" type="text" maxlength="80" placeholder="Municipio" required></div>
+            <div class="auth-field"><label for="authEstado">Estado</label><input id="authEstado" type="text" autocomplete="address-level1" maxlength="80" placeholder="Estado" required></div>
+          </div>
+          <div class="auth-section-label">Contacto de emergencia</div>
+          <div class="auth-field"><label for="authEmergencyName">Nombre del contacto</label><input id="authEmergencyName" type="text" maxlength="80" placeholder="Nombre completo" required></div>
+          <div class="auth-field"><label for="authEmergencyPhone">Teléfono de emergencia</label><input id="authEmergencyPhone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 dígitos" required></div>
+          <div class="auth-section-label">Redes sociales <span style="font-weight:500;text-transform:none;letter-spacing:0">(opcional)</span></div>
+          <div class="auth-two-col">
+            <div class="auth-field"><label for="authInstagram">Instagram</label><input id="authInstagram" type="text" maxlength="100" placeholder="@usuario"></div>
+            <div class="auth-field"><label for="authFacebook">Facebook</label><input id="authFacebook" type="text" maxlength="120" placeholder="Perfil o enlace"></div>
+          </div>
+          <div class="auth-field"><label for="authTikTok">TikTok</label><input id="authTikTok" type="text" maxlength="100" placeholder="@usuario"></div>
+        </div>
+        <div class="auth-field"><label for="authEmail">Correo electrónico</label><input id="authEmail" type="email" autocomplete="email" maxlength="120" placeholder="tunombre@correo.com" required></div>
+        <div class="auth-field"><label for="authPassword">Contraseña</label><input id="authPassword" type="password" autocomplete="new-password" minlength="6" placeholder="Mínimo 6 caracteres" required></div>
+        <button class="btn-primary" id="authSubmit" type="submit">Crear mi cuenta</button>
+      </form>
+    </section>
+  </div>
+  <!-- HEADER -->
+  <header class="header" id="inicio">
+    <div class="header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">🎁</span>
+        <span class="logo-text">Regalandia</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <div class="nav-item has-dropdown">
+          <button class="nav-link dropdown-toggle" type="button">Categorías ▾</button>
+          <div class="dropdown-menu">
+            <a href="#cat-boda" data-cat="boda">💍 Boda</a>
+            <a href="#cat-graduacion" data-cat="graduacion">🎓 Graduación</a>
+            <a href="#cat-xv" data-cat="xv">👑 XV Años</a>
+            <a href="#cat-bautizos" data-cat="bautizos">🕊️ Bautizos</a>
+            <a href="#cat-infantiles" data-cat="infantiles">🧸 Infantiles</a>
+            <a href="#cat-para-el" data-cat="para-el">🧔 Para él</a>
+            <a href="#cat-para-ella" data-cat="para-ella">👩 Para ella</a>
+          </div>
+        </div>
+        <a href="#mesa" class="nav-link">Mi Mesa de Regalos</a>
+        <a href="#como-funciona" class="nav-link">Cómo funciona</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="auth-actions" id="authActions">
+          <button class="auth-link" id="btnLogin" type="button">Iniciar sesión</button>
+          <button class="btn-primary btn-sm" id="btnRegister" type="button">Crear cuenta</button>
+          <span class="auth-user" id="authUser"><span class="auth-avatar" id="authAvatar">U</span><span id="authUserName"></span><button class="auth-link" id="btnLogout" type="button">Salir</button></span>
+        </div>
+        <button class="btn-cart" id="btnCart" type="button" aria-label="Abrir carrito">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="btn-primary btn-sm" id="btnCrearLista" type="button">Crear mi lista</button>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- CART SIDEBAR -->
+  <aside class="cart-sidebar" id="cartSidebar" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Carrito para el festejado</h2>
+      <button class="btn-close" id="btnCloseCart" type="button" aria-label="Cerrar">×</button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <p class="cart-empty">Tu carrito está vacío.<br>Agrega regalos para el festejado.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button class="btn-primary btn-block" id="btnCheckout" type="button">Proceder al pago</button>
+      <p class="cart-note">Los regalos se entregarán en el domicilio del festejado.</p>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+
+
+  <!-- CHECKOUT / PASARELA DE PAGO: DEMOSTRACIÓN -->
+  <section class="checkout-modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="checkout-panel">
+      <div class="checkout-head">
+        <div><h2 id="checkoutTitle">Finaliza tu compra</h2><p>Elige cómo quieres realizar tu pago.</p></div>
+        <button class="btn-close" id="closeCheckout" type="button" aria-label="Cerrar">×</button>
+      </div>
+      <div class="checkout-content" id="checkoutContent">
+        <div id="checkoutFormView">
+        <div class="checkout-total"><span>Total a pagar</span><strong id="checkoutTotal">$0</strong></div>
+        <div class="payment-options" role="radiogroup" aria-label="Método de pago">
+          <label class="payment-option selected" data-method="card"><input type="radio" name="paymentMethod" value="card" checked><span class="payment-symbol">▰</span><strong>Tarjeta</strong><small>Crédito o débito</small></label>
+          <label class="payment-option" data-method="spei"><input type="radio" name="paymentMethod" value="spei"><span class="payment-symbol">⇄</span><strong>Transferencia</strong><small>SPEI</small></label>
+        </div>
+        <div class="payment-pane" id="paymentPane">
+          <div id="cardPane">
+            <h3>Datos de tarjeta · Vista de demostración</h3>
+            <div class="payment-fields">
+              <div class="payment-field full"><label for="payCardName">Nombre del titular</label><input id="payCardName" autocomplete="cc-name" placeholder="Como aparece en la tarjeta"></div>
+              <div class="payment-field full"><label for="payCardNumber">Número de tarjeta</label><input id="payCardNumber" inputmode="numeric" autocomplete="cc-number" maxlength="19" placeholder="0000 0000 0000 0000"></div>
+              <div class="payment-field"><label for="payExpiry">Vencimiento</label><input id="payExpiry" autocomplete="cc-exp" maxlength="5" placeholder="MM/AA"></div>
+              <div class="payment-field"><label for="payCvv">CVV</label><input id="payCvv" inputmode="numeric" autocomplete="cc-csc" maxlength="4" placeholder="123"></div>
+            </div>
+          </div>
+          <div id="speiPane" hidden>
+            <h3>Pago mediante SPEI</h3>
+            <div class="spei-box"><strong>Datos de transferencia · Vista de demostración</strong><span>Banco receptor: Regalandia<br>CLABE: •••• •••• •••• •••• ••••<br>Referencia: REGALANDIA-DEMO</span></div>
+          </div>
+        </div>
+        <div class="checkout-actions"><button class="btn-secondary" id="backToCart" type="button">Volver al carrito</button><button class="btn-primary" id="confirmPayment" type="button">Simular pago</button></div>
+        </div>
+        <div class="checkout-success" id="checkoutSuccessView" hidden><div class="success-mark">✓</div><h3>¡Flujo de pago completado!</h3><p id="checkoutSuccessMessage"></p><p><strong id="checkoutSuccessTotal"></strong></p><button class="btn-primary" id="finishDemo" type="button">Volver a Regalandia</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERO -->
+  <section class="hero hero-regalandia">
+    <div class="hero-content hero-copy">
+      <p class="hero-badge"><span>✦</span> Mesa de Regalos Digital <span>✦</span></p>
+      <h1>Regalos que llegan <span>directo al corazón</span> del festejado</h1>
+      <p class="hero-sub">Haz que cada celebración sea inolvidable. Elige tus regalos favoritos, compártelos con tus invitados y nosotros nos encargamos de entregarlos.</p>
+      <div class="hero-actions">
+        <a href="#productos" class="btn-primary">Ver productos <span aria-hidden="true">→</span></a>
+        <a href="#mesa" class="btn-secondary">Crear mi mesa <span aria-hidden="true">✦</span></a>
+      </div>
+      <div class="hero-trust"><span>♡</span> Celebra a tu manera · Regala con el corazón</div>
+    </div>
+    <div class="hero-visual hero-carousel-wrap" aria-label="Carrusel de celebraciones">
+      <div class="diamond-glow"></div>
+      <div class="event-diamond" id="eventDiamond">
+        <div class="event-slide active" data-title="Bodas" data-caption="Un comienzo para recordar" style="--slide-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85')">
+          <div class="event-overlay"><strong>Bodas</strong><small>Un comienzo para recordar</small></div>
+        </div>
+        <div class="event-slide" data-title="XV Años" data-caption="Brilla en tu gran día" style="--slide-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=85')">
+          <div class="event-overlay"><strong>XV Años</strong><small>Brilla en tu gran día</small></div>
+        </div>
+        <div class="event-slide" data-title="Cumpleaños" data-caption="Momentos llenos de alegría" style="--slide-image:url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=85')">
+          <div class="event-overlay"><strong>Cumpleaños</strong><small>Momentos llenos de alegría</small></div>
+        </div>
+        <div class="event-slide" data-title="Baby shower" data-caption="Una bienvenida muy especial" style="--slide-image:url('https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1000&q=85')">
+          <div class="event-overlay"><strong>Baby shower</strong><small>Una bienvenida muy especial</small></div>
+        </div>
+        <div class="event-slide" data-title="Graduaciones" data-caption="Celebra todo lo que lograste" style="--slide-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=85')">
+          <div class="event-overlay"><strong>Graduaciones</strong><small>Celebra todo lo que lograste</small></div>
+        </div>
+        <div class="event-slide" data-title="Bautizos" data-caption="Un día lleno de amor" style="--slide-image:url('https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1000&q=85')">
+          <div class="event-overlay"><strong>Bautizos</strong><small>Un día lleno de amor</small></div>
+        </div>
+      </div>
+      <button class="event-arrow event-prev" type="button" aria-label="Evento anterior">‹</button>
+      <button class="event-arrow event-next" type="button" aria-label="Evento siguiente">›</button>
+      <div class="event-dots" id="eventDots" aria-label="Elegir celebración"></div>
+    </div>
+  </section>
+
+  <!-- CATEGORÍAS RÁPIDAS -->
+  <section class="categories-section" id="categorias">
+    <div class="container">
+      <h2 class="section-title">Explora por ocasión</h2>
+      <div class="categories-grid">
+        <a href="#cat-boda" class="cat-card" data-cat="boda">
+          <span class="cat-icon">💍</span>
+          <h3>Boda</h3>
+          <p>Para el gran día</p>
+        </a>
+        <a href="#cat-graduacion" class="cat-card" data-cat="graduacion">
+          <span class="cat-icon">🎓</span>
+          <h3>Graduación</h3>
+          <p>Un logro para celebrar</p>
+        </a>
+        <a href="#cat-xv" class="cat-card" data-cat="xv">
+          <span class="cat-icon">👑</span>
+          <h3>XV Años</h3>
+          <p>Una celebración especial</p>
+        </a>
+        <a href="#cat-bautizos" class="cat-card" data-cat="bautizos">
+          <span class="cat-icon">🕊️</span>
+          <h3>Bautizos</h3>
+          <p>Momentos de fe</p>
+        </a>
+        <a href="#cat-infantiles" class="cat-card" data-cat="infantiles">
+          <span class="cat-icon">🧸</span>
+          <h3>Infantiles</h3>
+          <p>Juguetes y más</p>
+        </a>
+        <a href="#cat-para-el" class="cat-card" data-cat="para-el">
+          <span class="cat-icon">🧔</span>
+          <h3>Para él</h3>
+          <p>Ideas prácticas</p>
+        </a>
+        <a href="#cat-para-ella" class="cat-card" data-cat="para-ella">
+          <span class="cat-icon">👩</span>
+          <h3>Para ella</h3>
+          <p>Detalles únicos</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS DESTACADOS + FILTRO -->
+  <section class="products-section" id="productos">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Productos</h2>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="boda">Boda</button>
+          <button class="filter-btn" data-filter="graduacion">Graduación</button>
+          <button class="filter-btn" data-filter="xv">XV Años</button>
+          <button class="filter-btn" data-filter="bautizos">Bautizos</button>
+          <button class="filter-btn" data-filter="infantiles">Infantiles</button>
+          <button class="filter-btn" data-filter="para-el">Para él</button>
+          <button class="filter-btn" data-filter="para-ella">Para ella</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Se llenan con JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="how-section" id="como-funciona">
+    <div class="container">
+      <h2 class="section-title">¿Cómo funciona la Mesa de Regalos?</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>El festejado elige</h3>
+          <p>Selecciona de nuestro catálogo los regalos que realmente desea recibir.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Comparte el enlace</h3>
+          <p>Envía el link único de tu mesa a todos los invitados por WhatsApp o correo.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Los invitados compran</h3>
+          <p>Cada invitado elige y paga el regalo que desea regalar. ¡Sin duplicados!</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Nosotros entregamos</h3>
+          <p>Compramos y llevamos los regalos al domicilio del festejado en la fecha acordada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MI MESA DE REGALOS: CREADOR INTERACTIVO -->
+  <section class="mesa-section" id="mesa">
+    <div class="container">
+      <div class="mesa-shell">
+        <div class="mesa-topline">
+          <span class="mesa-kicker">Tu celebración, a tu manera</span>
+          <h2>Crea tu Mesa de Regalos</h2>
+          <p>Personaliza tu evento, elige los regalos que te gustaría recibir y prepara una página especial para compartir con tus invitados.</p>
+          <div class="mesa-progress" aria-label="Progreso de creación de la mesa">
+            <span id="mesaProgress1" class="active"></span><span id="mesaProgress2"></span><span id="mesaProgress3"></span>
+          </div>
+        </div>
+        <div class="mesa-layout">
+          <div class="mesa-builder">
+            <div id="mesaStep1">
+              <h3>1. ¿Qué vamos a celebrar?</h3>
+              <p class="mesa-help">Elige el tipo de evento. Esto definirá el estilo de la página de tu mesa.</p>
+              <div class="event-choice-grid" id="eventChoiceGrid">
+                <button class="event-choice" type="button" data-event="boda"><span class="event-symbol">B</span>Boda</button>
+                <button class="event-choice" type="button" data-event="xv"><span class="event-symbol">XV</span>XV años</button>
+                <button class="event-choice" type="button" data-event="graduacion"><span class="event-symbol">G</span>Graduación</button>
+                <button class="event-choice" type="button" data-event="bautizo"><span class="event-symbol">BA</span>Bautizo</button>
+                <button class="event-choice" type="button" data-event="infantil"><span class="event-symbol">I</span>Fiesta infantil</button>
+                <button class="event-choice" type="button" data-event="cumpleanos"><span class="event-symbol">C</span>Cumpleaños</button>
+                <button class="event-choice" type="button" data-event="otro"><span class="event-symbol">+</span>Otro evento</button>
+              </div>
+              <div class="mesa-field full" style="margin-top:4px"><label>Tipo de lista</label></div>
+              <div class="mesa-type-options" role="group" aria-label="Tipo de lista">
+                <button class="mesa-type-option selected" type="button" data-list-mode="individual" aria-pressed="true"><strong>Lista individual</strong><span>Una persona o pareja organiza su mesa.</span></button>
+                <button class="mesa-type-option" type="button" data-list-mode="grupal" aria-pressed="false"><strong>Lista grupal</strong><span>Varias personas organizan y comparten una misma lista.</span></button>
+              </div>
+              <div class="mesa-group-fields" id="mesaGroupFields">
+                <div class="mesa-field full"><label for="mesaGroupName">Nombre del grupo</label><input id="mesaGroupName" type="text" maxlength="70" placeholder="Ej. Familia García"></div>
+                <div class="mesa-field full"><label for="mesaGroupMembers">Integrantes (separados por coma)</label><input id="mesaGroupMembers" type="text" maxlength="180" placeholder="Ej. Ana, Luis, Mariana y Carlos"></div>
+                <p class="mesa-group-note full">Los nombres aparecerán en la mesa compartida. En esta versión de demostración, la edición se realiza desde este mismo navegador.</p>
+              </div>
+              <div class="mesa-form-grid">
+                <div class="mesa-field full"><label for="mesaNombre">Nombre del festejado o anfitriones *</label><input id="mesaNombre" type="text" maxlength="70" placeholder="Ej. Ana y Luis" autocomplete="name"></div>
+                <div class="mesa-field"><label for="mesaFecha">Fecha del evento</label><input id="mesaFecha" type="date"></div>
+                <div class="mesa-field"><label for="mesaLugar">Lugar (opcional)</label><input id="mesaLugar" type="text" maxlength="90" placeholder="Ej. Salón Jardín"></div>
+                <div class="mesa-field full"><label for="mesaMensaje">Mensaje para tus invitados</label><textarea id="mesaMensaje" maxlength="220" placeholder="Nos encantará compartir este día contigo. Elige el regalo que más te guste..."></textarea></div>
+              </div>
+              <div class="mesa-actions"><button class="btn-primary" id="btnAbrirMesa" type="button">Continuar a elegir regalos →</button></div>
+              <p class="mesa-hint">* El nombre es necesario para crear la vista previa de tu mesa. Puedes modificar los datos después.</p>
+            </div>
+            <div id="mesaStep2" hidden>
+              <h3>2. Elige los regalos que deseas recibir</h3>
+              <p class="mesa-help">Explora el catálogo y pulsa el corazón de cada producto que quieras agregar. Tu selección aparecerá en esta mesa.</p>
+              <div class="mesa-event-summary" id="mesaStepSummary"><strong>Tu evento</strong><span>Personaliza tu celebración</span></div>
+              <div class="mesa-actions">
+                <button class="btn-primary" id="btnExploreCatalog" type="button">Explorar catálogo</button>
+                <button class="btn-secondary" id="btnBackToDetails" type="button">Editar datos</button>
+              </div>
+              <p class="mesa-hint">Puedes agregar o quitar regalos cuando quieras. La lista se guarda en este navegador.</p>
+            </div>
+            <div id="mesaStep3" hidden>
+              <h3>3. Tu mesa está lista para revisar</h3>
+              <p class="mesa-help">Comprueba los datos y los regalos. Después podrás abrir la vista que verán tus invitados.</p>
+              <div class="mesa-event-summary" id="mesaFinalSummary"><strong>Tu evento</strong><span>Detalles del evento</span></div>
+              <div class="mesa-actions">
+                <button class="btn-primary" id="btnPreviewMesa" type="button">Ver mi Mesa de Regalos</button>
+                <button class="btn-secondary" id="btnContinueShopping" type="button">Seguir eligiendo</button>
+              </div>
+              <p class="mesa-hint">La vista previa se genera con el estilo correspondiente a tu celebración.</p>
+            </div>
+          </div>
+          <aside class="mesa-side">
+            <div class="mesa-side-head"><h3>Tu selección</h3><span class="mesa-count" id="mesaCount">0 regalos</span></div>
+            <div class="mesa-event-summary empty" id="mesaLiveEvent"><strong>Tu evento aparecerá aquí</strong><span>Primero elige una celebración y personaliza sus datos.</span></div>
+            <div id="wishlistItems" class="wishlist-items">
+              <div class="mesa-empty"><div class="mesa-empty-mark">♡</div> Todavía no agregas regalos.<br>Cuando elijas productos, aparecerán aquí.</div>
+            </div>
+            <div class="mesa-total-row"><span>Total estimado de regalos</span><strong id="mesaTotal">$0</strong></div>
+            <div class="mesa-side-actions">
+              <button class="btn-secondary btn-sm" id="btnCopyLink" type="button" disabled>Copiar enlace</button>
+              <button class="btn-primary btn-sm" id="btnSidePreview" type="button" disabled>Vista previa</button>
+            </div>
+            <p class="mesa-hint" id="mesaSideHint">Completa los datos del evento y selecciona al menos un regalo para generar tu mesa.</p>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mesa-floating" id="mesaFloating"><span id="mesaFloatingText">Tu mesa · 0 regalos</span><button type="button" id="btnFloatingMesa">Revisar mi mesa</button></div>
+  <div class="mesa-toast" id="mesaToast" role="status" aria-live="polite"></div>
+  <div class="mesa-modal" id="mesaPreviewModal" role="dialog" aria-modal="true" aria-label="Vista previa de la Mesa de Regalos">
+    <div class="mesa-public-card">
+      <div class="mesa-public-hero" id="mesaPublicHero" data-theme="boda">
+        <span class="mesa-public-kicker" id="mesaPublicKicker">Mesa de Regalos</span>
+        <h2 id="mesaPublicTitle">¡Celebremos juntos!</h2>
+        <p id="mesaPublicMessage">Nos encantará compartir este momento contigo.</p>
+        <div class="mesa-public-date" id="mesaPublicDate"></div>
+        <div class="mesa-public-group" id="mesaPublicGroup"></div>
+      </div>
+      <div class="mesa-public-body"><h3>Regalos que nos gustaría recibir</h3><div class="mesa-public-products" id="mesaPublicProducts"></div></div>
+      <div class="mesa-public-footer" id="mesaPublicFooter">Gracias por formar parte de este día tan especial.</div>
+      <div class="mesa-modal-actions" id="mesaModalActions"><button class="btn-secondary" type="button" id="btnCloseMesaPreview">Cerrar vista previa</button><button class="btn-primary" type="button" id="btnShareMesaPreview">Copiar enlace para invitados</button></div>
+    </div>
+  </div>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">Regalandia</span>
+        <p>Mesa de Regalos digital para eventos sociales. Bodas, XV años, bautizos y más.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Categorías</h4>
+        <a href="#cat-boda">Boda</a>
+        <a href="#cat-graduacion">Graduación</a>
+        <a href="#cat-xv">XV Años</a>
+        <a href="#cat-bautizos">Bautizos</a>
+        <a href="#cat-infantiles">Infantiles</a>
+        <a href="#cat-para-el">Para él</a>
+        <a href="#cat-para-ella">Para ella</a>
+      </div>
+      <div class="footer-links">
+        <h4>Empresa</h4>
+        <a href="#">Nosotros</a>
+        <a href="#">Cómo funciona</a>
+        <a href="#">Contacto</a>
+        <a href="#">Términos</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p>📍 Av. Central, Agricola Pantitlan, Ciudad de México</p>
+        <p>📞 (+52) 55 6937 0364</p>
+        <p>✉️ <a href="mailto:david151840646@gmail.com">david151840646@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Regalandia · Proyecto de Ingenieria de Diseño · Caso 1 – Mesa de Regalos</p>
+    </div>
+  </footer>
+
+  
+
+  
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>

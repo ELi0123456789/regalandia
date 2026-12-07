@@ -1,0 +1,370 @@
+[
+ {
+  "id": 1,
+  "name": "Set de vajilla premium 12 piezas",
+  "price": 1899,
+  "category": "boda",
+  "emoji": "🍽️",
+  "description": "Porcelana blanca con detalles dorados."
+ },
+ {
+  "id": 2,
+  "name": "Peluche oso gigante 80 cm",
+  "price": 749,
+  "category": "infantiles",
+  "emoji": "🧸",
+  "description": "Suave y lavable. Ideal para cumpleaños."
+ },
+ {
+  "id": 3,
+  "name": "Reloj inteligente deportivo",
+  "price": 1599,
+  "category": "para-el",
+  "emoji": "⌚",
+  "description": "Monitor de ritmo cardíaco y GPS."
+ },
+ {
+  "id": 4,
+  "name": "Set de maquillaje profesional",
+  "price": 1299,
+  "category": "para-ella",
+  "emoji": "💄",
+  "description": "Paleta completa + brochas."
+ },
+ {
+  "id": 5,
+  "name": "Cruz de plata con cadena",
+  "price": 899,
+  "category": "bautizos",
+  "emoji": "✝️",
+  "description": "Diseño elegante para el sacramento."
+ },
+ {
+  "id": 6,
+  "name": "Collar de perlas cultivadas",
+  "price": 2199,
+  "category": "xv",
+  "emoji": "📿",
+  "description": "Clásico para la quinceañera."
+ },
+ {
+  "id": 7,
+  "name": "Licuadora de alto rendimiento",
+  "price": 1499,
+  "category": "boda",
+  "emoji": "🥤",
+  "description": "Acero inoxidable, 1000W."
+ },
+ {
+  "id": 8,
+  "name": "Juego de toallas de baño 6 pzas",
+  "price": 899,
+  "category": "boda",
+  "emoji": "🛁",
+  "description": "Algodón egipcio 600 g/m²."
+ },
+ {
+  "id": 9,
+  "name": "Cafetera espresso automática",
+  "price": 3299,
+  "category": "boda",
+  "emoji": "☕",
+  "description": "Con molino integrado."
+ },
+ {
+  "id": 10,
+  "name": "Set de sartenes antiadherentes",
+  "price": 1199,
+  "category": "boda",
+  "emoji": "🍳",
+  "description": "5 piezas con tapa de vidrio."
+ },
+ {
+  "id": 11,
+  "name": "Lámpara de mesa decorativa",
+  "price": 749,
+  "category": "boda",
+  "emoji": "💡",
+  "description": "Estilo nórdico, base de madera."
+ },
+ {
+  "id": 12,
+  "name": "Aretes de plata con zirconia",
+  "price": 649,
+  "category": "xv",
+  "emoji": "💎",
+  "description": "Diseño delicado y brillante."
+ },
+ {
+  "id": 13,
+  "name": "Perfume floral 100 ml",
+  "price": 1099,
+  "category": "xv",
+  "emoji": "🌸",
+  "description": "Notas de jazmín y vainilla."
+ },
+ {
+  "id": 14,
+  "name": "Clutch de noche elegante",
+  "price": 899,
+  "category": "xv",
+  "emoji": "👛",
+  "description": "Acabado satinado con cadena."
+ },
+ {
+  "id": 15,
+  "name": "Kit de skincare coreano",
+  "price": 1399,
+  "category": "xv",
+  "emoji": "✨",
+  "description": "Limpieza, tónico y crema."
+ },
+ {
+  "id": 16,
+  "name": "Auriculares inalámbricos rosa",
+  "price": 999,
+  "category": "xv",
+  "emoji": "🎧",
+  "description": "Cancelación de ruido."
+ },
+ {
+  "id": 17,
+  "name": "Trajecito de algodón orgánico",
+  "price": 549,
+  "category": "bautizos",
+  "emoji": "👶",
+  "description": "Talla 0-3 meses, blanco."
+ },
+ {
+  "id": 18,
+  "name": "Álbum de recuerdos del bebé",
+  "price": 399,
+  "category": "bautizos",
+  "emoji": "📖",
+  "description": "Páginas para fotos y anécdotas."
+ },
+ {
+  "id": 19,
+  "name": "Sonajero de madera natural",
+  "price": 279,
+  "category": "bautizos",
+  "emoji": "🔔",
+  "description": "Seguro y ecológico."
+ },
+ {
+  "id": 20,
+  "name": "Manta de recibimiento bordada",
+  "price": 649,
+  "category": "bautizos",
+  "emoji": "🛏️",
+  "description": "Con el nombre del bebé."
+ },
+ {
+  "id": 21,
+  "name": "Marco de foto con ángel",
+  "price": 349,
+  "category": "bautizos",
+  "emoji": "👼",
+  "description": "Resina y plata."
+ },
+ {
+  "id": 22,
+  "name": "Bloques de construcción 120 pzas",
+  "price": 599,
+  "category": "infantiles",
+  "emoji": "🧱",
+  "description": "Compatible con marcas populares."
+ },
+ {
+  "id": 23,
+  "name": "Muñeca articulada con accesorios",
+  "price": 449,
+  "category": "infantiles",
+  "emoji": "👧",
+  "description": "Incluye ropa intercambiable."
+ },
+ {
+  "id": 24,
+  "name": "Pista de autos con loop",
+  "price": 799,
+  "category": "infantiles",
+  "emoji": "🏎️",
+  "description": "2 autos incluidos."
+ },
+ {
+  "id": 25,
+  "name": "Tablet educativa para niños",
+  "price": 1299,
+  "category": "infantiles",
+  "emoji": "📱",
+  "description": "Apps preinstaladas y control parental."
+ },
+ {
+  "id": 26,
+  "name": "Kit de arte y manualidades",
+  "price": 349,
+  "category": "infantiles",
+  "emoji": "🎨",
+  "description": "Crayones, acuarelas y stickers."
+ },
+ {
+  "id": 27,
+  "name": "Pelota saltarina con luces",
+  "price": 299,
+  "category": "infantiles",
+  "emoji": "⚽",
+  "description": "Ideal para exteriores."
+ },
+ {
+  "id": 28,
+  "name": "Rompecabezas 1000 piezas",
+  "price": 399,
+  "category": "infantiles",
+  "emoji": "🧩",
+  "description": "Paisaje de fantasía."
+ },
+ {
+  "id": 29,
+  "name": "Robot programable para niños",
+  "price": 1599,
+  "category": "infantiles",
+  "emoji": "🤖",
+  "description": "Aprende a programar jugando."
+ },
+ {
+  "id": 30,
+  "name": "Navaja multiusos premium",
+  "price": 699,
+  "category": "para-el",
+  "emoji": "🔪",
+  "description": "Acero inoxidable, 12 funciones."
+ },
+ {
+  "id": 31,
+  "name": "Billetera de piel genuina",
+  "price": 849,
+  "category": "para-el",
+  "emoji": "👛",
+  "description": "Con protección RFID."
+ },
+ {
+  "id": 32,
+  "name": "Auriculares gaming RGB",
+  "price": 1199,
+  "category": "para-el",
+  "emoji": "🎮",
+  "description": "Sonido 7.1 y micrófono."
+ },
+ {
+  "id": 33,
+  "name": "Set de herramientas 56 pzas",
+  "price": 999,
+  "category": "para-el",
+  "emoji": "🛠️",
+  "description": "Maletín organizador incluido."
+ },
+ {
+  "id": 34,
+  "name": "Termo de acero 750 ml",
+  "price": 449,
+  "category": "para-el",
+  "emoji": "🥤",
+  "description": "Mantiene temperatura 24 h."
+ },
+ {
+  "id": 35,
+  "name": "Gorra de béisbol premium",
+  "price": 399,
+  "category": "para-el",
+  "emoji": "🧢",
+  "description": "Ajuste perfecto, varios colores."
+ },
+ {
+  "id": 36,
+  "name": "Bolso de mano de cuero",
+  "price": 1699,
+  "category": "para-ella",
+  "emoji": "👜",
+  "description": "Diseño minimalista y elegante."
+ },
+ {
+  "id": 37,
+  "name": "Difusor de aromas ultrasónico",
+  "price": 599,
+  "category": "para-ella",
+  "emoji": "🌿",
+  "description": "Con luces LED y temporizador."
+ },
+ {
+  "id": 38,
+  "name": "Set de joyería en plata 925",
+  "price": 1299,
+  "category": "para-ella",
+  "emoji": "💍",
+  "description": "Collar + aretes + pulsera."
+ },
+ {
+  "id": 39,
+  "name": "Batidora de mano profesional",
+  "price": 899,
+  "category": "para-ella",
+  "emoji": "🧁",
+  "description": "5 velocidades + accesorios."
+ },
+ {
+  "id": 40,
+  "name": "Pijama de seda natural",
+  "price": 1099,
+  "category": "para-ella",
+  "emoji": "🌙",
+  "description": "Suave y transpirable."
+ },
+ {
+  "id": 41,
+  "name": "Libro de cocina gourmet",
+  "price": 449,
+  "category": "para-ella",
+  "emoji": "📚",
+  "description": "Recetas internacionales ilustradas."
+ },
+ {
+  "id": 42,
+  "name": "Reloj clásico para graduado",
+  "price": 1299,
+  "category": "graduacion",
+  "emoji": "⌚",
+  "description": "Un recuerdo elegante para celebrar el logro."
+ },
+ {
+  "id": 43,
+  "name": "Mochila ejecutiva para laptop",
+  "price": 999,
+  "category": "graduacion",
+  "emoji": "🎒",
+  "description": "Compartimento acolchado y diseño moderno."
+ },
+ {
+  "id": 44,
+  "name": "Pluma ejecutiva de regalo",
+  "price": 549,
+  "category": "graduacion",
+  "emoji": "🖊️",
+  "description": "Acabado metálico para una nueva etapa."
+ },
+ {
+  "id": 45,
+  "name": "Maleta de viaje de cabina",
+  "price": 1499,
+  "category": "graduacion",
+  "emoji": "🧳",
+  "description": "Ideal para comenzar nuevas aventuras."
+ },
+ {
+  "id": 46,
+  "name": "Audífonos inalámbricos",
+  "price": 899,
+  "category": "graduacion",
+  "emoji": "🎧",
+  "description": "Sonido nítido para estudiar y disfrutar."
+ }
+]
